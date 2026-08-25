@@ -1,4 +1,5 @@
-﻿export class TicketValidator {
+﻿ts
+export class TicketValidator {
   public static isValidTitle(title: string | null | undefined): boolean {
     if (!title) {
       return false;
